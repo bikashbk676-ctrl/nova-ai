@@ -1,0 +1,12 @@
+{
+  "actions": ["open_app", "open_url", "list_files", "open_file", "trash_file", "notify", "set_alarm", "remove_alarm"],
+  "confirmOnThisComputer": ["trash_file"],
+  "apps": [
+    { "id": "notepad", "name": "Notepad", "command": "notepad.exe", "aliases": ["नोटप्याड"] },
+    { "id": "calculator", "name": "Calculator", "command": "calc.exe", "aliases": ["क्याल्कुलेटर", "calc"] },
+    { "id": "paint", "name": "Paint", "command": "mspaint.exe", "aliases": ["पेन्ट"] }
+  ],
+  "folders": ["~/Documents/NOVA"],
+  "reminderLanguage": "ne",
+  "alarmSound": ""
+}

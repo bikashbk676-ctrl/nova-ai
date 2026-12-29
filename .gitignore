@@ -1,0 +1,7 @@
+node_modules/
+web/dist/
+server/data/
+.env
+companion/windows/config.json
+companion/windows/device.json
+companion/windows/alarms/
